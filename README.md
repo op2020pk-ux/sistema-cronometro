@@ -12,6 +12,9 @@ Permite iniciar la ejecución del programa mostrando una ventana principal con e
 
 Ventana de configuración donde el usuario ingresa su nombre y define el tiempo en minutos que va a estar conectado, validando los datos antes de pasar al cronómetro.
 
+![Imagen de Inicio del Sistema](Img_Sistema/Conexion.png)
+
+
 ## Cronómetro
 
 Muestra de forma dinámica el nombre del usuario, el tiempo asignado, un cronómetro en formato de alta precisión (horas, minutos, segundos y milisegundos) y controles para iniciar, detener, reiniciar o ver la información del desarrollador. También actualiza alertas visuales e imágenes según el tiempo restante.
